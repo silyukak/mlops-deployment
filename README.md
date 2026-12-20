@@ -28,3 +28,19 @@ mlops-deployment/
     ├── pyproject.toml
     └── uv.lock
 ```
+
+Памятка:
+
+```
+docker build -t name:tag .
+docker run -d --name container -p 8080:80 image
+docker ps -a
+docker image ls
+docker exec -it container bash
+docker logs -f container
+docker stop container
+docker start container
+docker rm container
+docker volume ls
+docker system df
+```
